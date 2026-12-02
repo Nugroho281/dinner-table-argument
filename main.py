@@ -7,7 +7,7 @@ Writes one sharp, funny sentence arguing an unpopular food opinion to
 
 import os
 
-LINE = "Salting food before tasting it isn't seasoning, it's telling the cook they failed before dinner."
+LINE = "Licking the plate clean isn't rude, it's the cook's only honest review."
 
 OUT_PATH = "/output/entry.txt"
 MAX_CHARS = 180
